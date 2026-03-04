@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "rapik.customgui.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"MixinGui"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

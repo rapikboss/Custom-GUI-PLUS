@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "custom-gui",
+	"version": "${version}",
+	"name": "Custom GUI PLUS",
+	"description": "This mod allows you to fully customize the game's interface!",
+	"authors": [
+		"rapik"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"icon": "assets/custom-gui/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"rapik.customgui.CustomGUI"
+		],
+		"client": [
+			"rapik.customgui.CustomGUIClient"
+		]
+	},
+	"mixins": [
+		"custom-gui.mixins.json",
+		{
+			"config": "custom-gui.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
